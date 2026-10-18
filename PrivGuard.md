@@ -1,5 +1,3 @@
-# PrivGuard
-
 **Privacy-first desktop protection.**
 
 PrivGuard is a desktop application focused on protecting user privacy by controlling access to sensitive information and enforcing privacy-related restrictions.
